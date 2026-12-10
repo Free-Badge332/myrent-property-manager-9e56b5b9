@@ -1,100 +1,170 @@
 [
   {
     "capability": "code",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Inspect and implement"
+    "status": "implemented",
+    "next_action": "Original frontend imported; separate Nest backend retained with supplied public .env settings. Nest backend is not running in the app runtime."
   },
   {
     "capability": "schema",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Inspect and implement"
+    "status": "implemented",
+    "next_action": "Core and private tables migrated to Lovable Cloud."
   },
   {
     "capability": "records",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Inspect and implement"
+    "next_action": "Supply CSV/JSON exports of existing application records."
   },
   {
     "capability": "auth identities",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Inspect and implement"
+    "next_action": "Supply original user IDs, verified email addresses, profiles and memberships; first-login migration not verified."
   },
   {
     "capability": "authorization",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Inspect and implement"
+    "status": "partially_verified",
+    "next_action": "Separate roles and participant policies applied; temporary renter read/create flow verified. Cross-account isolation and full admin workflows still require verification."
   },
   {
     "capability": "uploaded file bytes",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
     "status": "pending",
-    "next_action": "Inspect and implement"
+    "next_action": "Bundled images preserved; external uploaded files require export."
   },
   {
     "capability": "external providers",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
     "status": "pending",
-    "next_action": "Inspect and implement"
+    "next_action": "Fayda and Chapa retained in source; live credentials and provider callbacks need setup and verification."
   },
   {
-    "capability": "public endpoints",
-    "source": "GitHub frontend and backend",
+    "capability": "public endpoints, callbacks, webhooks, schedules",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
     "status": "pending",
-    "next_action": "Inspect and implement"
-  },
-  {
-    "capability": "callbacks",
-    "source": "GitHub frontend and backend",
-    "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Inspect and implement"
-  },
-  {
-    "capability": "webhooks",
-    "source": "GitHub frontend and backend",
-    "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Inspect and implement"
-  },
-  {
-    "capability": "schedules",
-    "source": "GitHub frontend and backend",
-    "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Inspect and implement"
+    "next_action": "Separate backend retained; external hosting/cutover needed for original callers. Cloud dispatcher covers app-internal requests, not all backend public endpoints."
   },
   {
     "capability": "secrets",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
     "status": "pending",
-    "next_action": "Inspect and implement"
+    "next_action": "Africa\u2019s Talking account absent; Fayda/Chapa service credentials absent."
   },
   {
     "capability": "cutover",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
     "status": "pending",
-    "next_action": "Inspect and implement"
+    "next_action": "Connect supplied existing backend through project Settings; no production URLs have been switched."
   },
   {
     "capability": "verification",
-    "source": "GitHub frontend and backend",
+    "source": "Supplied GitHub repositories and BUS requirements",
     "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Inspect and implement"
+    "status": "partially_verified",
+    "next_action": "66 app tests passed; desktop/mobile public pages, private notifications, hourly booking readback, automatic review prompt checked using temporary test account."
+  },
+  {
+    "capability": "BUS-06",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "blocked",
+    "next_action": "In-app confirmation present. SMS requires Africa\u2019s Talking account; email requires owned verified sender domain."
+  },
+  {
+    "capability": "BUS-07",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "Completion trigger creates review notification; verified in notification center."
+  },
+  {
+    "capability": "BUS-08",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "implemented",
+    "next_action": "Cancellation terms shown in checkout; shared agreement acceptance requires acknowledgement. Live agreement signing not yet verified."
+  },
+  {
+    "capability": "BUS-09",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "implemented",
+    "next_action": "English/Amharic navigation, search and help preserved; full public-page translation coverage remains incomplete."
+  },
+  {
+    "capability": "BUS-10",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "Private history, unread filter, mark-read actions checked as temporary renter."
+  },
+  {
+    "capability": "BUS-11",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "implemented",
+    "next_action": "Verified-owner toggle and server-controlled instant acceptance; payment still required. Live verified-owner booking not yet exercised."
+  },
+  {
+    "capability": "BUS-12",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "Hourly booking submitted and read back: two hours at 250 ETB, base 500 ETB, original 10% service fee, total 550 ETB."
+  },
+  {
+    "capability": "BUS-13",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "blocked",
+    "next_action": "Awash identified as candidate. Underwriter rental terms, limits, deductibles and premiums required; no insurance sold."
+  },
+  {
+    "capability": "BUS-14",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "implemented",
+    "next_action": "Code validation and authoritative discount calculation implemented. No invented live promotion; administrator code creation UI not added."
+  },
+  {
+    "capability": "BUS-15",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "implemented",
+    "next_action": "Existing verified badges preserved; verification controlled server-side."
+  },
+  {
+    "capability": "BUS-16",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "implemented",
+    "next_action": "Existing empty-search recommendations and clear-filter actions preserved."
+  },
+  {
+    "capability": "BUS-17",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "tested",
+    "next_action": "Existing guest-to-account favorite merge preserved and unit tested; device sign-in synchronization not exercised with live listings."
+  },
+  {
+    "capability": "BUS-18",
+    "source": "Supplied GitHub repositories and BUS requirements",
+    "outcome": "preserve",
+    "status": "implemented",
+    "next_action": "Contextual help links in booking, agreement signing and owner listing form; help search checked."
   }
 ]

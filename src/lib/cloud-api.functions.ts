@@ -83,7 +83,7 @@ export const publicCloudRequest = createServerFn({ method: "GET" })
     const url = process.env["SUPABASE_URL"];
     const key = process.env["SUPABASE_PUBLISHABLE_KEY"];
     if (!url || !key) throw new Error("The rental service is not configured.");
-    if (data.path === "/api/v1/health") return { status: "ok", timestamp: new Date().toISOString(), uptime: 0, environment: "cloud", version: "1.0.0", database: "connected" };
+
     const db = createClient<Database>(url, key, {
       auth: { persistSession: false, autoRefreshToken: false },
       global: { fetch: (target, init) => {
@@ -93,6 +93,7 @@ export const publicCloudRequest = createServerFn({ method: "GET" })
         return fetch(target, { ...init, headers });
       } },
     });
+    if (data.path === "/api/v1/health") { unwrap(await db.from("categories").select("id").limit(1)); return {status: "ok", timestamp: new Date().toISOString(), uptime: 0, environment: "cloud", version: "1.0.0", database: "connected"}; }
     if (data.method !== "GET") throw new Error("Sign in to continue.");
     if (data.path === "/api/v1/help") return unwrap(await db.from("help_articles").select("*").eq("published", true).order("sort").limit(200));
     if (data.path === "/api/v1/categories") return unwrap(await db.from("categories").select("*").eq("active", true).order("sort").limit(100));

@@ -155,6 +155,9 @@ function useRenterData(uid: string | null) {
   const listings = useQuery(publicListingsQuery);
   return {
     bookings: bookings.data ?? [],
+    bookingsLoading: bookings.isPending,
+    bookingsError: bookings.error,
+    retryBookings: bookings.refetch,
     favorites: favorites.data ?? [],
     agreements: agreements.data ?? [],
     payments: payments.data ?? [],
@@ -422,6 +425,8 @@ function RequestsTab({ d }: { d: D }) {
   const [activeAgreement, setActiveAgreement] = useState<{ agreement: any; title: string; initialView: "agreement" | "qr" } | null>(null);
   const [checkoutBooking, setCheckoutBooking] = useState<any | null>(null);
 
+  if (d.bookingsLoading) return <Panel title="My requests"><p className="py-8 text-sm text-muted-foreground">Loading your requests…</p></Panel>;
+  if (d.bookingsError) return <Panel title="My requests"><p role="alert" className="text-destructive">Your requests could not be loaded.</p><Button variant="outline" className="mt-4" onClick={() => void d.retryBookings()}>Try again</Button></Panel>;
   if (d.bookings.length === 0) {
     return (
       <Panel title="My requests">
