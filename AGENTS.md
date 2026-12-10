@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Imported application
+- Keep the TanStack bootstrap and pinned framework versions; the imported UI uses the target runtime.
+- Preserve generated connection and authentication modules; external backend linking is performed through project settings, not by overriding managed configuration.
+- Keep the REST-shaped rental dispatcher behind authenticated server middleware; authorize participants and roles on the server before privileged actions.

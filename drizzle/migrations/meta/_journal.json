@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796890178166,
+      "tag": "0000_restore_rental_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796890382046,
+      "tag": "0001_secure_rental_workflows_and_booking_options",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796890569321,
+      "tag": "0002_restore_private_rental_records",
+      "breakpoints": true
+    }
+  ]
+}

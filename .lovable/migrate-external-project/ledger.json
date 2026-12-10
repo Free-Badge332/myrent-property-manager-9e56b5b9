@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "schema",
+    "source": "GitHub frontend and backend",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "records",
+    "source": "GitHub frontend and backend",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "auth identities",
+    "source": "GitHub frontend and backend",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "authorization",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "external providers",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "callbacks",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "webhooks",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "schedules",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "secrets",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "cutover",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  },
+  {
+    "capability": "verification",
+    "source": "GitHub frontend and backend",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and implement"
+  }
+]
